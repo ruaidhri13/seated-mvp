@@ -45,7 +45,7 @@ public class TableService {
         // RULE 3: Update state and timer
         table.setState(nextState);
         table.setStateSince(Instant.now());
-        
+
         return repo.save(table);
     }
 }
